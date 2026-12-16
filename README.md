@@ -18,3 +18,7 @@ Notebook 内嵌训练代码，旁边的 Python 文件不是独立入口。修改
 先在 Issues 认领实验，再从 main 创建分支（如 exp/boundary-v2）。提交 PR 时记录提交号、GPU、seed、参数、最佳轮次和验证 mIoU。权重单独共享，不提交到 Git。用验证集选模，106 张测试图仅用于定稿终评。
 
 [候选方案](docs/EXPERIMENT_PLAN.md) · [详细设计](docs/EXPERIMENT_DESIGN.md) · [优先实验](docs/PRIORITY_EXPERIMENTS.md)。方案中的 A1 等编号与现有 Exp-A 至 D 分开使用。
+
+## 基线对照
+
+[复现 Notebook、50 轮记录、测试指标与误差诊断](baseline/README.md)。测试集预测不可替代验证集预测。
