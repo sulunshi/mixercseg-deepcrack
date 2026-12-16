@@ -11,3 +11,9 @@ checkpoints/
 *.pt
 *.ckpt
 *.zip
+
+# Track archived experiment checkpoints only under docs/Exp-*/artifacts/
+!/docs/Exp-*/artifacts/**/checkpoints/
+!/docs/Exp-*/artifacts/**/*.pth
+!/docs/Exp-*/artifacts/**/*.pt
+!/docs/Exp-*/artifacts/**/*.ckpt
