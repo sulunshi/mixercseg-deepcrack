@@ -1,0 +1,20 @@
+# MixerCSeg × DeepCrack｜深度学习课程项目
+
+基于 [MixerCSeg](https://github.com/spiderforest/MixerCSeg) 的裂缝分割改进实验。进入 [experiments](experiments)，下载对应的 ipynb，在 Google Colab 中上传打开。每个实验用独立 GPU 运行时，挂载自己的 Google Drive。
+
+| 编号 | 改进 | 运行建议 |
+|---|---|---|
+| Exp-A | [宽度加权](docs/Exp-A.md) | 按顺序执行 |
+| Exp-B | 边界监督 | L4，按顺序执行 |
+| Exp-C | 宽度加权 + 边界监督 | T4，按顺序执行 |
+| Exp-D | [原图细节修正](docs/Exp-D.md) | L4，先执行 1–6，测试步骤默认关闭 |
+
+A/B/C 在个人 Drive 没有基线文件时会跳过基线对照，仍可进入训练。要比较宽度覆盖率，请将同一基线的 history.json 和 best_predictions/（53 张验证样本对应的预测和标签）放在 MyDrive/MixerCSeg_Colab_Runs/DeepCrack_baseline_val_seed42/ 下。不要让两个会话写入同一实验目录。
+
+Notebook 内嵌训练代码，旁边的 Python 文件不是独立入口。修改脚本时同步更新 notebook。仓库不包含数据集、权重或个人运行记录。
+
+## 组内协作
+
+先在 Issues 认领实验，再从 main 创建分支（如 exp/boundary-v2）。提交 PR 时记录提交号、GPU、seed、参数、最佳轮次和验证 mIoU。权重单独共享，不提交到 Git。用验证集选模，106 张测试图仅用于定稿终评。
+
+[候选方案](docs/EXPERIMENT_PLAN.md) · [详细设计](docs/EXPERIMENT_DESIGN.md) · [优先实验](docs/PRIORITY_EXPERIMENTS.md)。方案中的 A1 等编号与现有 Exp-A 至 D 分开使用。
