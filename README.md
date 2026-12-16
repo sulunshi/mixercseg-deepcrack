@@ -13,9 +13,13 @@ A/B/C 在个人 Drive 没有基线文件时会跳过基线对照，仍可进入�
 
 Notebook 内嵌训练代码，旁边的 Python 文件不是独立入口。修改脚本时同步更新 notebook。仓库不包含数据集、权重或个人运行记录。
 
+## 实验结果
+
+- [K1 方向编码置零：验证集对照、曲线和 50 轮 CSV](docs/Exp-K1/README.md)
+
 ## 组内协作
 
-先在 Issues 认领实验，再从 main 创建分支（如 exp/boundary-v2）。提交 PR 时记录提交号、GPU、seed、参数、最佳轮次和验证 mIoU。权重单独共享，不提交到 Git。用验证集选模，106 张测试图仅用于定稿终评。
+组内可直接提交到 main，无需先认领 Issue 或提 PR。提交前先拉取最新版本，避免覆盖其他组员的改动。实验结果放在 docs 对应目录，注明数据划分、训练设置和最佳轮次，区分验证与测试。可以提交脱敏后的指标表和曲线；权重单独共享，不提交到 Git。用验证集选模，106 张测试图仅用于定稿终评。
 
 [候选方案](docs/EXPERIMENT_PLAN.md) · [详细设计](docs/EXPERIMENT_DESIGN.md) · [优先实验](docs/PRIORITY_EXPERIMENTS.md)。方案中的 A1 等编号与现有 Exp-A 至 D 分开使用。
 
