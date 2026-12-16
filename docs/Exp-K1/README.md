@@ -4,6 +4,17 @@
 
 [训练 Notebook](../../experiments/Exp-K1_方向编码置零.ipynb) · [50 轮验证指标 CSV](validation.csv) · [自训基线](../../baseline/README.md)
 
+## 完整训练产物
+
+**[下载原始输出目录 ZIP](https://github.com/sulunshi/mixercseg-deepcrack/releases/download/k1-seed42-v1/DeepCrack_K1_v1_seed42.zip)** · [Release 页面](https://github.com/sulunshi/mixercseg-deepcrack/releases/tag/k1-seed42-v1) · [SHA-256 清单](SHA256SUMS)
+
+- [最佳权重，第 31 轮](https://github.com/sulunshi/mixercseg-deepcrack/releases/download/k1-seed42-v1/checkpoint_best.pth) · [最新断点，第 50 轮](https://github.com/sulunshi/mixercseg-deepcrack/releases/download/k1-seed42-v1/checkpoint_latest.pth)
+- [完整逐轮指标 history.json](artifacts/history.json)（epoch 从 0 开始，30 对应第 31 轮）
+- [训练日志](artifacts/logs/train.log) · [验证日志](artifacts/logs/eval.log) · [实际训练脚本](artifacts/train_K1.py)
+- [最佳验证预测及标签](artifacts/best_predictions)：53 组同名配对，_pre.png 为预测，_lab.png 为标注。
+
+登录有权限的 GitHub 账号下载。先按上方 Notebook 准备同版本环境，再应用 train_K1.py 中的 HoGEdgeGateConv.forward 替换，最后加载 checkpoint 的 model 字段。只加载权重不会自动恢复置零逻辑。续训请复制至独立目录，调整总轮数与学习率计划，避免覆盖原始归档。
+
 ## 同一验证集、各取最佳轮次
 
 DeepCrack 训练 368 张、验证 53 张；L4，seed 42，50 轮，初始 LR 0.0005，BCE:Dice = 0.87:0.13，nbins = 180。K1 耗时 1:52:38。按验证 mIoU 选模，表中指标为百分数。
