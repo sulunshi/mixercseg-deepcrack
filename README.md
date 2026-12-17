@@ -15,6 +15,8 @@ Notebook 内嵌训练代码，旁边的 Python 文件不是独立入口。修改
 
 ## 实验结果
 
+- [F1 分割头 3×3 深度卷积：验证分析与曲线](docs/Exp-F1/README.md) · [完整产物与权重](docs/Exp-F1/artifacts/)
+
 - [K1 方向编码置零：验证集对照、曲线和 50 轮 CSV](docs/Exp-K1/README.md)
   - [全部训练产物](docs/Exp-K1/artifacts) · [最佳权重](docs/Exp-K1/artifacts/checkpoint_best.pth) · [最新断点](docs/Exp-K1/artifacts/checkpoint_latest.pth)
 
