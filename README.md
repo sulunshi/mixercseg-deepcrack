@@ -15,6 +15,10 @@ Notebook 内嵌训练代码，旁边的 Python 文件不是独立入口。修改
 
 ## 实验结果
 
+- [B1 细裂缝过采样：验证对照和曲线](docs/Exp-B1/README.md) · [完整产物与权重](docs/Exp-B1/artifacts/)
+
+- [A2 边界距离损失：验证对照和曲线](docs/Exp-A2/README.md) · [完整产物与权重](docs/Exp-A2/artifacts/)
+
 - [A1 距离加权 BCE：验证对照和曲线](docs/Exp-A1/README.md) · [完整产物与权重](docs/Exp-A1/artifacts/)
 
 - [D1 RGB跳跃连接：验证对照和曲线](docs/Exp-D1/README.md) · [完整产物与权重](docs/Exp-D1/artifacts/)
