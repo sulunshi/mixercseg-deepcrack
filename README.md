@@ -15,6 +15,8 @@ Notebook 内嵌训练代码，旁边的 Python 文件不是独立入口。修改
 
 ## 实验结果
 
+- [A1 距离加权 BCE：验证对照和曲线](docs/Exp-A1/README.md) · [完整产物与权重](docs/Exp-A1/artifacts/)
+
 - [D1 RGB跳跃连接：验证对照和曲线](docs/Exp-D1/README.md) · [完整产物与权重](docs/Exp-D1/artifacts/)
 
 - [G1 边缘辅助监督：验证对照和曲线](docs/Exp-G1/README.md) · [完整产物与权重](docs/Exp-G1/artifacts/)
