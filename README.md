@@ -15,6 +15,10 @@ Notebook 内嵌训练代码，旁边的 Python 文件不是独立入口。修改
 
 ## 实验结果
 
+- [D1 RGB跳跃连接：验证对照和曲线](docs/Exp-D1/README.md) · [完整产物与权重](docs/Exp-D1/artifacts/)
+
+- [G1 边缘辅助监督：验证对照和曲线](docs/Exp-G1/README.md) · [完整产物与权重](docs/Exp-G1/artifacts/)
+
 - [F1 分割头 3×3 深度卷积：验证分析与曲线](docs/Exp-F1/README.md) · [完整产物与权重](docs/Exp-F1/artifacts/)
 
 - [K1 方向编码置零：验证集对照、曲线和 50 轮 CSV](docs/Exp-K1/README.md)
