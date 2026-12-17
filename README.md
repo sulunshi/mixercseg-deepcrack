@@ -15,6 +15,12 @@ Notebook 内嵌训练代码，旁边的 Python 文件不是独立入口。修改
 
 ## 实验结果
 
+- [I1 SRF去门控：验证对照和曲线](docs/Exp-I1/README.md) · [完整产物与权重](docs/Exp-I1/artifacts/)
+
+- [J1 LocalModule无门控：验证对照和曲线](docs/Exp-J1/README.md) · [完整产物与权重](docs/Exp-J1/artifacts/)
+
+- [M2 方向主方向旋转卷积：验证对照和曲线](docs/Exp-M2/README.md) · [完整产物与权重](docs/Exp-M2/artifacts/)
+
 - [B1 细裂缝过采样：验证对照和曲线](docs/Exp-B1/README.md) · [完整产物与权重](docs/Exp-B1/artifacts/)
 
 - [A2 边界距离损失：验证对照和曲线](docs/Exp-A2/README.md) · [完整产物与权重](docs/Exp-A2/artifacts/)
