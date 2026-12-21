@@ -17,3 +17,6 @@ checkpoints/
 !/docs/Exp-*/artifacts/**/*.pth
 !/docs/Exp-*/artifacts/**/*.pt
 !/docs/Exp-*/artifacts/**/*.ckpt
+
+docs/combo_runs/
+docs/combo_runs_ablation/

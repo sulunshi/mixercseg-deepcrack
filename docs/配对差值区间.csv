@@ -1,0 +1,13 @@
+﻿对比,指标,2.5%,97.5%
+J1D1_B 减 baseline,F1,1.1239,3.2081
+J1D1_B 减 baseline,BF1,3.9310,7.3655
+J1D1_B 减 baseline,细段覆盖率,12.5703,23.5940
+J1D1 减 baseline,F1,0.2703,2.2706
+J1D1 减 baseline,BF1,-0.1314,3.6469
+J1D1 减 baseline,细段覆盖率,15.5614,23.8567
+J1 减 baseline,F1,0.9163,2.6966
+J1 减 baseline,BF1,3.1482,6.0022
+J1 减 baseline,细段覆盖率,3.9508,10.9592
+D1 减 baseline,F1,0.1223,1.9236
+D1 减 baseline,BF1,-0.5992,2.6075
+D1 减 baseline,细段覆盖率,10.6870,19.2809
